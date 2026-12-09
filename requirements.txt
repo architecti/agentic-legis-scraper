@@ -1,0 +1,7 @@
+google-genai
+pydantic
+beautifulsoup4
+requests
+pypdf
+python-dotenv
+pytest
